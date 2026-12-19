@@ -219,3 +219,11 @@ footer .wrap { display: flex; justify-content: space-between; flex-wrap: wrap; g
 .kicker { color: var(--accent); }
 .contact { background: linear-gradient(180deg, #fff, var(--band)); }
 footer { margin-top: 0; background: var(--band); }
+
+/* intro + about share the left column; headshot centered on the right */
+.hero .wrap { align-items: center; }
+.hero-about { margin-top: 48px; padding-top: 36px; border-top: 1px solid var(--line); }
+.hero-about h2 { font-size: 26px; }
+.hero-about p { max-width: 640px; }
+.headshot { align-self: center; }
+@media (max-width: 820px) { .hero-about { margin-top: 32px; } }
