@@ -1,24 +1,19 @@
 /* Anuj Kadakia — portfolio */
 :root {
-  --bg: #fbfbfa;
+  color-scheme: light;
+  --bg: #ffffff;
+  --band: #f7f9fc;
   --surface: #ffffff;
-  --ink: #16181d;
-  --ink-2: #4a4f5a;
-  --ink-3: #7b808b;
-  --line: #e6e6e3;
-  --accent: #1f4fd8;
-  --accent-soft: #eef2fd;
+  --ink: #1a1d24;
+  --ink-2: #4b5260;
+  --ink-3: #808796;
+  --line: #e8ebf0;
+  --accent: #2b59e0;
+  --accent-soft: #edf2ff;
   --green: #127a4a;
   --radius: 14px;
-  --shadow: 0 1px 2px rgba(16, 24, 40, .04), 0 8px 24px rgba(16, 24, 40, .06);
+  --shadow: 0 1px 2px rgba(16, 24, 40, .04), 0 12px 32px rgba(43, 89, 224, .10);
   --max: 1040px;
-}
-@media (prefers-color-scheme: dark) {
-  :root {
-    --bg: #0f1115; --surface: #161920; --ink: #eceef2; --ink-2: #b4b9c4; --ink-3: #868c99;
-    --line: #262a33; --accent: #7aa2ff; --accent-soft: #1a2340; --green: #4cc38a;
-    --shadow: 0 1px 2px rgba(0,0,0,.3), 0 8px 24px rgba(0,0,0,.25);
-  }
 }
 * { box-sizing: border-box; }
 html { scroll-behavior: smooth; scroll-padding-top: 72px; }
@@ -208,3 +203,19 @@ footer .wrap { display: flex; justify-content: space-between; flex-wrap: wrap; g
 .pdf-embed { border: 1px solid var(--line); border-radius: 14px; overflow: hidden; background: #f2f2f0; aspect-ratio: 16 / 10; }
 .pdf-embed iframe { width: 100%; height: 100%; border: 0; display: block; }
 @media (max-width: 720px) { .pdf-embed { display: none; } }
+
+/* light, airy finish */
+.hero { position: relative; overflow: hidden; padding-bottom: 80px; }
+.hero::before { content: ""; position: absolute; inset: -20% -10% auto auto; width: 70%; height: 140%;
+  background: radial-gradient(closest-side, rgba(43, 89, 224, .10), transparent 70%),
+              radial-gradient(closest-side at 30% 70%, rgba(255, 170, 120, .10), transparent 70%);
+  pointer-events: none; z-index: 0; }
+.hero .wrap { position: relative; z-index: 1; }
+.headshot { border: 6px solid #fff; }
+#experience, #education { background: var(--band); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); padding-bottom: 64px; }
+#projects { padding-bottom: 40px; }
+.job, .edu-row, .project, .card { box-shadow: 0 1px 2px rgba(16, 24, 40, .03); transition: box-shadow .2s, transform .2s; }
+.job:hover, .card:hover { box-shadow: var(--shadow); }
+.kicker { color: var(--accent); }
+.contact { background: linear-gradient(180deg, #fff, var(--band)); }
+footer { margin-top: 0; background: var(--band); }

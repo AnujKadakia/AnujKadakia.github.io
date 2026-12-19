@@ -2,7 +2,7 @@
 
 Personal portfolio of **Anuj Kadakia**: data science, AI and engineering projects.
 
-**Live site:** https://anujkadakia.github.io
+**Live site:** https://anujkadakia.fyi
 
 ## What's inside
 - **AI Customer Support Agent & LLM Evaluation Harness**: fintech support agent evaluated on 210 cases, including 150 real CFPB complaints ([code](https://github.com/AnujKadakia/ai-support-agent))
